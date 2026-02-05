@@ -24,7 +24,6 @@ Ecommercely is a straightforward e-commerce project that illustrates the creatio
 💳 Stripe Integration: Secure Stripe payment integration allows users to make seamless online transactions.
 
 
-Admin Panel Github: https://github.com/krish-7104/ecommercely-admin
 
 ## Environment Variables
 
@@ -49,7 +48,7 @@ Before you begin, ensure you have the following installed:
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/krish-7104/ecommercely-website
+   git clone https://github.com/Treonix-in/ecommercly-website.git
    cd ecommercely-website
    ```
 
@@ -97,6 +96,3 @@ Before you begin, ensure you have the following installed:
    npm start
    ```
 
-### Related Repositories
-
-- **Admin Panel**: https://github.com/krish-7104/ecommercely-admin
